@@ -1,0 +1,4 @@
+17행 제외 — could not convert string to float: '결측'
+18행 제외 — could not convert string to float: ''
+19행 제외 — 정상 범위를 벗어났습니다.
+20행 제외 — list index out of range
